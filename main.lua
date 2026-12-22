@@ -847,6 +847,23 @@ false, -- control signal wave shape type
 
 },
 
+{
+
+[[
+shake it
+with passion
+]], -- routine title
+
+1, -- default playback speed
+
+129, -- total number of routine steps
+
+1.4, -- control signal amplitude offset
+
+false, -- control signal wave shape type
+
+},
+
   }
   
   self.choice=6
