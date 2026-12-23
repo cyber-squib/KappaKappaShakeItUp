@@ -866,7 +866,7 @@ false, -- control signal wave shape type
 
   }
   
-  self.choice=6
+  self.choice=7
 
   return self
 
