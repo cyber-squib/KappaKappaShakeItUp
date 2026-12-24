@@ -1219,6 +1219,8 @@ function SceneDance:init(routineSelection)
   --[[ 057 ]] table.insert(_gfx,love.graphics.newImage("resource/StepRightXboxMotionBlur.png"))
   --[[     ]]
   --[[ 001 ]] table.insert(_sfx,love.audio.newSource("resource/Routines/"..routineSelection.."/Tune.wav","static"))
+  --[[     ]]
+  --[[ 002 ]] table.insert(_sfx,love.audio.newSource("resource/Routines/"..routineSelection.."/Song.wav","static"))
   --[[     ]] 
   --[[ 001 ]] table.insert(_cfx,love.sound.newSoundData("resource/Routines/"..routineSelection.."/Micromanager0 Bounced.wav"))
   --[[     ]] 
@@ -1624,6 +1626,8 @@ function _start()
   
   _sfx[1]:play()
   
+  _sfx[2]:play()
+  
   _sfx[1]:setPitch(_defaultPlaybackSpeed)
   
   ---[[debug]]_fail()
@@ -1693,6 +1697,8 @@ end
 function Blossom:yoinksThat()
 
   self.yoinks=100
+  
+  _sfx[2]:setVolume(0)
 
 end
 
@@ -1700,7 +1706,11 @@ function Blossom:spriteYoinksEnabled()
 
   if self.yoinks>0 then return 1
   
-  else return 0
+  else
+  
+    _sfx[2]:setVolume(1)
+  
+    return 0
   
   end
 
