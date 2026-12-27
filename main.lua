@@ -340,7 +340,7 @@ _vGamepadTypeColor={
 
 }
 
-_gamepadCurrentType=_gamepadType.nintendo
+_gamepadCurrentType=_gamepadType.playstation
 
 _faceButtonRegular={
 
@@ -856,7 +856,7 @@ with passion
 
 1, -- default playback speed
 
-129, -- total number of routine steps
+77, -- total number of routine steps
 
 1.4, -- control signal amplitude offset
 
