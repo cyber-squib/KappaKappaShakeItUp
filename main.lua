@@ -340,7 +340,7 @@ _vGamepadTypeColor={
 
 }
 
-_gamepadCurrentType=_gamepadType.playstation
+_gamepadCurrentType=_gamepadType.nintendo
 
 _faceButtonRegular={
 
@@ -480,9 +480,9 @@ function _touchpadButton(x,y,w,h)
 
 end
 
-function love.mousepressed(x,y,dx,dy,p)
+--function love.mousepressed(x,y,dx,dy,p)
 
---function love.touchpressed(id,x,y,dx,dy,p)
+function love.touchpressed(id,x,y,dx,dy,p)
 
   local b=_touchpadButton(x,y,love.graphics.getWidth(),love.graphics.getHeight())
   
